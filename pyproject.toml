@@ -4,9 +4,7 @@
 # tests/ directory.
 #
 # Almost every tool is standard-library only. The exceptions are noted in the
-# README table; where such a tool also has a test suite, its third-party imports
-# are pinned in the dev group below so `uv run pytest` has them:
-#   - requests: dbricks-folder-archiver (pre-installed on Databricks Runtime)
+# README table.
 
 [project]
 name = "one-file-tools"
@@ -17,7 +15,7 @@ requires-python = ">=3.10"
 dependencies = []
 
 [dependency-groups]
-dev = ["pytest>=8.0", "requests>=2.32"]
+dev = ["pytest>=8.0"]
 
 [tool.uv]
 package = false
